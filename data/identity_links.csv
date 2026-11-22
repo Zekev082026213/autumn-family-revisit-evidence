@@ -68,5 +68,5 @@ LS1,VX1,VX2,possible,,2026-11-14
 LS2,VX1,VX3,possible,,2026-11-15
 LS3,VX2,VX3,distinct,,2026-11-16
 LS4,VX1,VX4,distinct,,2026-11-17
-LS5,VX1,VX2,equivalent,LS1,2026-11-26
+LS5,VX1,VX2,equivalent,LS1,2026-12-10
 LS6,VX3,VX5,possible,,2026-11-22
