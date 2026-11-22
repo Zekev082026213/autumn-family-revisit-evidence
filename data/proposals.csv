@@ -1,0 +1,6 @@
+proposal,source_museum,target_museums,cohort_lo,cohort_hi,event_type,min_families,exclusive
+J1,M1,M2|M3,2026-11-03,2026-11-09,workshop,3,yes
+J2,M1,M2|M4,2026-11-04,2026-11-10,workshop,3,yes
+J3,M1,M3,2026-11-03,2026-11-08,workshop,2,yes
+J4,M2,M1|M3,2026-11-02,2026-11-09,gallery,4,no
+J5,M1,M4,2026-11-13,2026-11-19,gallery,2,yes
